@@ -398,8 +398,9 @@ void AutoVocalChainAudioProcessorEditor::resized()
         l3.setBounds (cardX + cardW - subW - 14, row2Y, subW, 16);
         s3.setBounds (cardX + cardW - subW - 14, row2Y + 14, subW, subH);
     };
-void AutoVocalChainAudioProcessorEditor::timerCallback()
 }
+
+void AutoVocalChainAudioProcessorEditor::timerCallback()
 {
     updateSpectrum();
 
